@@ -17,6 +17,8 @@ Welcome to the friend wiki!
 →アプローチ変えてみる
 
 #### 今まで
+* アプリ内ですることはメモのみ
+* Social情報はAPIから自動で取得
 
 ![image](https://cloud.githubusercontent.com/assets/20659491/23689311/1988f510-03fd-11e7-8e0e-c6a741fab83d.png)
 ```
@@ -40,6 +42,8 @@ API
 ```
 
 #### これから
+* アプリ内ですることはメモと、 *友達申請・フォロー*
+* アプリ内でSocial状況を管理する。最低限現在の友達状況くらいはAPIとかで見に行くべき？
 
 ![image](https://cloud.githubusercontent.com/assets/20659491/23689419/c7650d2c-03fd-11e7-88c6-265c56c1458f.png)
 
