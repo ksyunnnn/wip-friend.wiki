@@ -5,3 +5,70 @@ Welcome to the friend wiki!
 ![image](https://cloud.githubusercontent.com/assets/20659491/23413198/5c181bdc-fe1b-11e6-869c-31d963e7e109.png)
 
 ## チケット作成する
+
+## チケットを消化する
+
+## 考え方を変える
+
+###【課題】FacebookAPIから完全に友達を読み込めなさそう
+* Wantedlyとか、一覧読み込んでそうなサービスはある。できるのでは？
+* そもそもAPIに依存しない別ルート探すべき？
+
+→アプローチ変えてみる
+
+#### 今まで
+
+![image](https://cloud.githubusercontent.com/assets/20659491/23689311/1988f510-03fd-11e7-8e0e-c6a741fab83d.png)
+```
+[friend]
+name
+..other info
+
+[Facebook]
+info
+--
+={API}=>friend
+
+[Twitter]
+info
+--
+={API}=>friend
+
+--
+API
+={data}=>friend
+```
+
+#### これから
+
+![image](https://cloud.githubusercontent.com/assets/20659491/23689419/c7650d2c-03fd-11e7-88c6-265c56c1458f.png)
+
+```
+[user]
+name
+..other info
+facebook_id
+twtter_id
+--
+connect
+={Friend.new}=>friend
+
+[friend]
+name
+..other info
+facebook_id
+twtter_id
+--
+connect
+={Friend.new}=>friend_A
+
+[friend_A]
+name
+..other info
+facebook_id
+twtter_id
+--
+connect
+={Friend.connect}=>user
+```
+
