@@ -76,3 +76,5 @@ connect
 ={Friend.connect}=>user
 ```
 
+# 懸念
+* APIで読み込めなければ、一人では使えない。登録者数が鍵になる、、
